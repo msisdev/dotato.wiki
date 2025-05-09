@@ -98,7 +98,7 @@ What will happen:
 
 
 
-# `dotato init`
+## `dotato init`
 Create example `dotato.yaml` file if there isn't config file.
 
 
