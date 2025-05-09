@@ -7,6 +7,7 @@ All commands
 > dotato export group <group> <resolver>
 > dotato import plan <group> <resolver>
 > dotato import group <group> <resolver>
+> dotato init
 > dotato unlink plan <group> <resolver>
 > dotato unlink group <group> <resolver>
 > dotato version
@@ -94,6 +95,11 @@ What will happen:
 ### Link mode
 - Select dotfiles in each remote folder.
 - Move dotfiles to corresponding dotato path and create symlinks instead.
+
+
+
+# `dotato init`
+Create example `dotato.yaml` file if there isn't config file.
 
 
 
