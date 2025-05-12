@@ -1,4 +1,4 @@
-## Dotfile manager
+## What is dotfile manager
 
 <img src="https://github.com/msisdev/dotato/blob/main/wiki/background/diagram.png" alt="diagram" width="50%">
 
