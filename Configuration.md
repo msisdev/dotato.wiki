@@ -10,7 +10,7 @@ Minimum configuration
 ***
 
 
-# 1. `dotato.yaml`
+# `dotato.yaml`
 Use `dotato init` to create example file.
 
 ```yaml
@@ -51,14 +51,14 @@ A directory containing `dotato.yaml` is recognized as a dotato directory.
 ***
 
 
-# 2. `.dotatoignore`
-Rules in `.dotatoignore` file will be applied on dotato commands.
+# `.dotatoignore`
+Rules in `.dotatoignore` file will be applied in dotato commands.
 - Dotato decides which files to import/export with `.dotatoignore` file.
 - Use ignore rule to exclude unnecessary files.
 
 Currently dotato is depending on `github.com/sabhiram/go-gitignore` package to parse and apply ignore rules.
 
-## 2.1. Rule
+## Rule
 dotato follows [gitignore](https://git-scm.com/docs/gitignore) rule.
 - Rules can either include or ignore files/directories.
 - Rules listed later in the ignore file take precedence.
@@ -78,12 +78,12 @@ Because you are ignoring all files and directories at line 1, dotato will not ap
 
 
 
-## 2.2. Global rule
+## Global rule
 You can write global rule with a `.dotatoignore` file in the same directory with `dotato.yaml`
 - It is treated as another group rule.
 - It is applied first before each group rule.
 
-### 2.2.1. Usage: Ignore direct file
+### Usage: Ignore direct file
 If you have a `README.md` in a group dir:
 ```
 .
@@ -105,7 +105,7 @@ Then dotato will ignore all the direct `README.md` file in each group directory.
 
 
 
-### 2.2.2. Usage: Ignore deep file
+### Usage: Ignore deep file
 If you have many `README.md` in different depths:
 ```
 .
@@ -129,7 +129,7 @@ Then dotato will ignore all the `README.md` file in each group directory.
 
 
 
-## 2.3. Group rule
+## Group rule
 You can write group rule with `.dotatoignore` file in any depth under the group directory.
 - Just like gitignore, each file will make effect at its place.
 - If you don't write group rule, you are including everything.
