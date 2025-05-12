@@ -1,6 +1,6 @@
 ## What is dotfile manager
 
-<img src="https://github.com/msisdev/dotato/blob/main/wiki/background/diagram.png" alt="diagram" width="50%">
+<img src="https://github.com/msisdev/dotato/blob/main/wiki/background/diagram.png" alt="diagram" width="75%">
 
 **Dotfile** is a config file that your app uses. (e.g. `.bashrc` used by bash)
 
