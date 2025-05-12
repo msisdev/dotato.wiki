@@ -7,3 +7,5 @@
 **Dotfile manager** is a tool for moving dotfiles to your backup directory.
 - It should know which dotfiles to move.
 - It should know where dotfiles were at.
+
+Popular clouds are: GitHub, DropBox, etc...
