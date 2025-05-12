@@ -1,5 +1,4 @@
-# CLI
-
+# dotato
 All commands
 ```
 > dotato danger unlink
@@ -46,8 +45,8 @@ Terms
 
 
 
-## `dotato danger`
-### `dotato danger unlink`
+## dotato danger
+### dotato danger unlink
 ```
 > dotato danger unlink
 ```
@@ -66,7 +65,7 @@ What will happen:
 
 
 
-## `dotato export`
+## dotato export
 ```
 > dotato export plan <plan> <resolver>
 > dotato export group <group> <resolver>
@@ -82,7 +81,7 @@ What will happen:
 
 
 
-## `dotato import`
+## dotato import
 ```
 > dotato import plan <plan> <resolver>
 > dotato import group <group> <resolver>
@@ -98,12 +97,12 @@ What will happen:
 
 
 
-## `dotato init`
+## dotato init
 Create example `dotato.yaml` file if there isn't config file.
 
 
 
-## `dotato unlink`
+## dotato unlink
 ```
 > dotato unlink plan <plan> <resolver>
 > dotato unlink group <group> <resolver>
@@ -115,7 +114,7 @@ Create example `dotato.yaml` file if there isn't config file.
 - Replace symlinks with dotato files.
 - Dotato files will remain untouched.
 
-## `dotato version`
+## dotato version
 ```
 > dotato version
 ```
