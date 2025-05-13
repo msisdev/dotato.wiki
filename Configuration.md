@@ -32,16 +32,10 @@ plans:
 #  - You can use multiple resolvers in the same group.
 #  - You can use tilde or env var in a resolver.
 #  - '%FOO%' is not handled. Use '$FOO' or '${FOO}' instead.
-#
-# groups:
-#   bash:
-#     nux: "$HOME"
-#     mac: "$MY_DIR/bash"
 groups:
   bash:
     nux: "~"
     mac: "$HOME"
-
 ```
 
 A directory containing `dotato.yaml` is recognized as a dotato directory.
@@ -80,7 +74,7 @@ Because you are ignoring all files and directories at line 1, dotato will not ap
 
 ## Global rule
 You can write global rule with a `.dotatoignore` file in the same directory with `dotato.yaml`
-- It is treated as another group rule.
+- It is treated as if it is another group rule.
 - It is applied first before each group rule.
 
 ### Usage: Ignore direct file
@@ -132,6 +126,6 @@ Then dotato will ignore all the `README.md` file in each group directory.
 ## Group rule
 You can write group rule with `.dotatoignore` file in any depth under the group directory.
 - Just like gitignore, each file will make effect at its place.
-- If you don't write group rule, you are including everything.
+- If you don't write group rule, that means you are including everything.
 
 
