@@ -1,6 +1,6 @@
 ## What is dotfile manager
 
-<img src="https://github.com/msisdev/dotato/blob/main/wiki/background/diagram.png" alt="diagram" width="75%">
+<img src="https://github.com/msisdev/dotato/blob/main/assets/background/diagram.png" alt="diagram" width="100%">
 
 **Dotfile** is a config file that your app uses. (e.g. `.bashrc` used by bash)
 
@@ -8,4 +8,4 @@
 - It should know which dotfiles to move.
 - It should know where dotfiles were at.
 
-Popular clouds are: GitHub, DropBox, etc...
+You can use any cloud: GitHub, DropBox, etc.
